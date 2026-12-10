@@ -7,7 +7,7 @@ Prototipação e validação experimental de uma pedaleira digital autônoma em 
 
 ### Funcionalidades Implementadas
 * **Condicionamento e Filtragem:** Bloqueio digital de nível DC, filtro IIR *Notch* sintonizado em $60\text{ Hz}$ ($-17{,}5\text{ dB}$ na fundamental) e *Noise Gate* adaptativo.
-* **Efeitos em Tempo Real:** Modo linear (*Clean*), saturação não linear (*Distortion / Overdrive*) e reverberação (*Reverb*).
+* **Efeitos em Tempo Real:** Modo linear (*Clean*) e saturação não linear (*Distortion / Overdrive*).
 * **Afinador Cromático:** Estimação de frequência fundamental ($f_0$) por autocorrelação com exibição em display OLED I2C.
 * **Telemetria Serial:** Captura de janelas brutas de entrada e saída para análise espectral (FFT) e tempo-frequência (STFT) no MATLAB.
 
